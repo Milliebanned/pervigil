@@ -12,16 +12,16 @@
   "close_ms": 1795813200000,
   "kind": "weekend",
   "last_prices": {
-   "NVDA": 151.39,
-   "TSLA": 402.43,
-   "AAPL": 359.78,
-   "MSFT": 496.9,
-   "AMZN": 256.77,
-   "GOOGL": 279.59,
-   "META": 631.44,
-   "SPY": 733.13,
-   "QQQ": 655.78,
-   "COIN": 108.11
+   "NVDA": 151.23,
+   "TSLA": 403.13,
+   "AAPL": 358.54,
+   "MSFT": 495.66,
+   "AMZN": 256.38,
+   "GOOGL": 279.43,
+   "META": 628.39,
+   "SPY": 731.24,
+   "QQQ": 655.24,
+   "COIN": 108.12
   }
  },
  "risk": {
@@ -29,5 +29,5 @@
   "halted": false,
   "blocked": []
  },
- "last_decision_ms": 1795973961859
+ "last_decision_ms": 1795996632650
 }
