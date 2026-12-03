@@ -68,3 +68,4 @@ time_utc,session,instrument,ticker,direction,action,why,quantity,price,notional_
 2026-12-01T10:40:09Z,2026-12-01,RNVDAUSDT,NVDA,buy,open long,agent decision,6.121276,156.4447,957.64,0.9576,0.00,9570.19,-1.44
 2026-12-02T08:45:33Z,2026-12-01,RCOINUSDT,COIN,sell,close long,flat 15 min after the open,5.200083,111.4243,579.42,0.5794,4.78,9581.12,+10.94
 2026-12-02T08:45:33Z,2026-12-01,RNVDAUSDT,NVDA,sell,close long,flat 15 min after the open,6.121276,157.3413,963.13,0.9631,5.49,9579.68,-1.44
+2026-12-03T11:16:43Z,2026-12-03,RCOINUSDT,COIN,sell,open short,agent decision,8.149450,93.9930,765.99,0.7660,0.00,9578.53,-1.15
