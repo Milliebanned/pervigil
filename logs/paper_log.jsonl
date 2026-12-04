@@ -299,3 +299,4 @@
 {"time": "2026-12-04T07:44:55Z", "event": "exchange_orders", "session": "2026-12-03", "venue": "Bitget demo futures", "orders": [{"ticker": "COIN", "symbol": "COINUSDT", "side": "buy", "size": "8.15", "reduce_only": true, "order_id": "1512652178365726720", "status": "filled", "price": 95.55, "filled": "8.15"}]}
 {"time": "2026-12-04T07:44:55Z", "event": "session_start", "session": "2026-12-04", "kind": "overnight", "equity": 9548.65}
 {"time": "2026-12-04T07:44:55Z", "event": "decision_error", "session": "2026-12-04", "error": "LLM call failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"}
+{"time": "2026-12-04T16:51:45Z", "event": "session_exit", "session": "2026-12-04", "fills": [], "equity": 9548.65, "ret": 0.0}
