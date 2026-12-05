@@ -302,3 +302,4 @@
 {"time": "2026-12-04T16:51:45Z", "event": "session_exit", "session": "2026-12-04", "fills": [], "equity": 9548.65, "ret": 0.0}
 {"time": "2026-12-04T23:47:30Z", "event": "session_start", "session": "2026-12-07", "kind": "weekend", "equity": 9548.65}
 {"time": "2026-12-04T23:47:30Z", "event": "decision_error", "session": "2026-12-07", "error": "LLM call failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"}
+{"time": "2026-12-05T07:26:22Z", "event": "decision_error", "session": "2026-12-07", "error": "LLM call failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"}
