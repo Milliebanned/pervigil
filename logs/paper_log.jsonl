@@ -306,3 +306,4 @@
 {"time": "2026-12-05T17:01:34Z", "event": "decision_error", "session": "2026-12-07", "error": "LLM call failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"}
 {"time": "2026-12-05T23:02:04Z", "event": "decision_error", "session": "2026-12-07", "error": "LLM call failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"}
 {"time": "2026-12-06T13:12:46Z", "event": "decision_error", "session": "2026-12-07", "error": "LLM call failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"}
+{"time": "2026-12-06T21:45:21Z", "event": "decision_error", "session": "2026-12-07", "error": "LLM call failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"}
