@@ -7,21 +7,21 @@
   "costs": 79.30018149327053
  },
  "session": {
-  "id": "2026-12-11",
-  "open_ms": 1796999400000,
-  "close_ms": 1796936400000,
-  "kind": "overnight",
+  "id": "2026-12-14",
+  "open_ms": 1797258600000,
+  "close_ms": 1797022800000,
+  "kind": "weekend",
   "last_prices": {
-   "NVDA": 125.0951,
-   "TSLA": 345.73,
-   "AAPL": 341.03,
-   "MSFT": 440.3,
-   "AMZN": 249.4351,
-   "GOOGL": 270.13,
-   "META": 640.9988,
-   "SPY": 702.19,
-   "QQQ": 629.49,
-   "COIN": 99.33
+   "NVDA": 127.79,
+   "TSLA": 351.39,
+   "AAPL": 339.78,
+   "MSFT": 441.82,
+   "AMZN": 253.38,
+   "GOOGL": 271.13,
+   "META": 690.54,
+   "SPY": 709.01,
+   "QQQ": 643.19,
+   "COIN": 99.71
   }
  },
  "risk": {
@@ -29,5 +29,5 @@
   "halted": false,
   "blocked": []
  },
- "last_decision_ms": 1796947069542
+ "last_decision_ms": 1797060936964
 }
