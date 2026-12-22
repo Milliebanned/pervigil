@@ -1,37 +1,12 @@
 {
  "book": {
-  "cash": 10323.439878611161,
-  "qty": {
-   "NVDA": -5.655851190387138
-  },
-  "entry": {
-   "NVDA": 135.15239
-  },
-  "traded": 56910.693855871585,
-  "costs": 85.36614298530978
+  "cash": 9556.375254398949,
+  "qty": {},
+  "entry": {},
+  "traded": 57676.99218175791,
+  "costs": 86.51539899529725
  },
- "session": {
-  "id": "2026-12-22",
-  "open_ms": 1797949800000,
-  "close_ms": 1797886800000,
-  "kind": "overnight",
-  "last_prices": {
-   "NVDA": 135.22,
-   "TSLA": 386.5,
-   "AAPL": 344.4,
-   "MSFT": 461.79,
-   "AMZN": 270.0,
-   "GOOGL": 290.36,
-   "META": 725.5,
-   "SPY": 729.84,
-   "QQQ": 672.39,
-   "COIN": 95.76
-  }
- },
- "risk": {
-  "start_equity": 9559.80247455186,
-  "halted": false,
-  "blocked": []
- },
+ "session": null,
+ "risk": null,
  "last_decision_ms": 1797924520384
 }
