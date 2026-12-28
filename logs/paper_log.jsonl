@@ -393,3 +393,4 @@
 {"time": "2026-12-27T14:23:53Z", "event": "decision_error", "session": "2026-12-28", "error": "LLM call failed: HTTP 403: b'RBAC: access denied'"}
 {"time": "2026-12-27T19:36:07Z", "event": "decision_error", "session": "2026-12-28", "error": "LLM call failed: HTTP 403: b'RBAC: access denied'"}
 {"time": "2026-12-27T23:40:42Z", "event": "decision_error", "session": "2026-12-28", "error": "LLM call failed: HTTP 403: b'RBAC: access denied'"}
+{"time": "2026-12-28T05:57:33Z", "event": "decision_error", "session": "2026-12-28", "error": "LLM call failed: HTTP 403: b'RBAC: access denied'"}
