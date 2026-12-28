@@ -6,28 +6,7 @@
   "traded": 61497.52122219344,
   "costs": 92.24618974779261
  },
- "session": {
-  "id": "2026-12-28",
-  "open_ms": 1798468200000,
-  "close_ms": 1798146000000,
-  "kind": "weekend",
-  "last_prices": {
-   "NVDA": 139.23,
-   "TSLA": 387.97,
-   "AAPL": 346.46,
-   "MSFT": 463.94,
-   "AMZN": 272.95,
-   "GOOGL": 290.15,
-   "META": 730.79,
-   "SPY": 737.12,
-   "QQQ": 675.39,
-   "COIN": 97.76
-  }
- },
- "risk": {
-  "start_equity": 9539.411832494807,
-  "halted": false,
-  "blocked": []
- },
+ "session": null,
+ "risk": null,
  "last_decision_ms": 1798437453933
 }
